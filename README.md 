@@ -1,0 +1,16 @@
+# Bond Pricing & Liquidity Engine
+
+This Streamlit application prices bonds using an NSS yield curve,
+calibrated on liquid instruments and adjusted for liquidity effects.
+
+## Features
+- Excel cashflow upload
+- Yield curve calibration (NSS)
+- Liquidity-adjusted bond pricing
+- RMSE model quality metric
+- Interactive web interface (Streamlit)
+
+## How to run locally
+```bash
+pip install -r requirements.txt
+streamlit run app.py
